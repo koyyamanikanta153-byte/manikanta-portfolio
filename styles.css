@@ -125,7 +125,7 @@ h1 span {
   background: linear-gradient(135deg, rgba(32,215,255,.42), rgba(255,79,216,.18));
   filter: blur(14px);
 }
-.avatar { height: 95px; width: 95px; display:grid; place-items:center; border-radius: 24px; background: var(--gradient-main); color: #fff; font: 800 1.4rem Manrope; transform: rotate(-4deg); margin-bottom: 30px; box-shadow: 0 15px 35px rgba(124,92,255,.30); }
+.avatar { height: 85px; width: 150px; display:grid; place-items:center; border-radius: 24px; background: var(--gradient-main); color: #fff; font: 800 1.4rem Manrope; transform: rotate(-4deg); margin-bottom: 30px; box-shadow: 0 15px 35px rgba(124,92,255,.30); }
 .availability { font-size: .82rem; color: var(--muted); display:flex; gap:8px; align-items:center; }
 .availability span { width:8px; height:8px; border-radius:50%; background: var(--accent-5); box-shadow:0 0 0 5px rgba(101,246,166,.10), 0 0 18px rgba(101,246,166,.45); }
 .hero-card h2 { font-size: 2rem; letter-spacing: -.04em; margin: 18px 0 10px; }
